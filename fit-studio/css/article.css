@@ -1,0 +1,82 @@
+html {
+  font-family: Ubuntu, Oswald, sans-serif;
+}
+
+body * {
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.article-img {
+  margin: 60px 0;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  max-height: 512px;
+  object-fit: cover;
+}
+
+.article-video {
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: 512px;
+  object-fit: cover;
+}
+
+h1 {
+  font-family: Oswald;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 115%;
+  text-transform: uppercase;
+  max-width: 596px;
+  margin-bottom: 40px;
+}
+
+.article-text {
+  font-family: Ubuntu;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+h2 {
+  font-family: Oswald;
+  font-weight: 600;
+  font-size: 36px;
+  text-transform: uppercase;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.article-list {
+  font-family: Ubuntu;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  margin-bottom: 80px;
+  padding-left: 20px;
+}
+
+ul li::marker {
+  color: #3596ed;
+  font-size: 24px;
+}
+
+.article-item {
+  margin-bottom: 12px;
+}
+
+article {
+  padding-top: 80px;
+  padding-bottom: 120px;
+}
